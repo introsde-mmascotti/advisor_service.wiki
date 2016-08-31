@@ -1,6 +1,9 @@
 # Advisor Service
 The Advisor Service gives an advice to the user about the fitness, the weight and the meals.
 
+## WSDL location  
+``` https://idesmm-advisor.herokuapp.com?wsdl ```  
+
 #Objects
 The webservice uses the *Person* and *Measure* objects defined by the 
 [Healthprofile Storage Service](https://github.com/introsde-mmascotti/healthprofile_storage_service/wiki#the-objects) and the *Recipe* object defined by the [Recipe Service](https://github.com/introsde-mmascotti/recipe_storage_service/wiki#recipe).
