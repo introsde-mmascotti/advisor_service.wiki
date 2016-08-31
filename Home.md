@@ -16,4 +16,4 @@ Returns a weight advice for the person identified by *person_id*. The weight adv
 Returns the recommended calory intake for the person *p*.  
 
 ``` String getMealAdvice(Person p, List<Recipe> meals) ```  
-Returns a meal advice for the person *p* and the *meals* the person intends to consume in a single day. The advice is given based on the physical activity and the body mass index. If the body mass index is to hight, the daily intake is reduced.
+Returns a meal advice for the person *p* and the *meals* the person intends to consume in a single day. The advice is given based on the physical activity and the body mass index. If the body mass index is to high, the daily intake is reduced.
