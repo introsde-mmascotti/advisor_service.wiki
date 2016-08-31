@@ -10,7 +10,7 @@ The webservice uses the *Person* and *Measure* objects defined by the
 Returns an advice of the fitness of the person identified by *person_id*. The fitness advice is given based on the PAL factor history of the last week.
 
 ``` String getWeightAdvice(Integer person_id) ```  
-Returns a weight advice fitness of the person identified by *person_id*. The weight advice is given based on the body mass index (BMI). See: https://en.wikipedia.org/wiki/Body_mass_index
+Returns a weight advice of the person identified by *person_id*. The weight advice is given based on the body mass index (BMI). See: https://en.wikipedia.org/wiki/Body_mass_index
 
 ``` Double getRecommendedIntake(Person p) ```  
 Returns the recommended calory intake for the person *p*.  
